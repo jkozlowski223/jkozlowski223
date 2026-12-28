@@ -1,13 +1,67 @@
-# Hi 👋, I'm Julek
-
-### Bachelor of Engineering (BEng) in Telecommunications and ICT | Junior IT Administrator | ML/DL Enthusiast
-
-- 🔭 I'm currently working on **Currently working on my Master's thesis in Teleinformatics, focusing on Deep Learning and Post-Quantum Cryptography.**
-
-- 🌱 I'm currently learning **Currently expanding my knowledge and practical skills in **Video Processing, Deep Learning (DL), YOLO models, Cryptography, and PyTorch**.**
-
-- 📫 How to reach me **julokozlowskipriv@gmail.com**
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/android" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=androidstudio" alt="android" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/cplusplus" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/docker" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/go" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=go" alt="go" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/huggingface" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/huggingface" alt="huggingface" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jupyter" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/keras" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" alt="keras" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/matplotlib" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/numpy" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/ollama" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/ollama" alt="ollama" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pandas" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postman" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postman" alt="postman" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pytorch" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=pytorch" alt="pytorch" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/react" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="react" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/scikit_learn" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=scikitlearn" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/tensorflow" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=tensorflow" alt="tensorflow" width="40" height="40"/> </a></p>
-
+<h1 align="center">Welcome, my name is Juliusz</h1>
+ 
+<p align="center">
+  <b>Machine Learning Engineer · Junior IT Administrator</b><br>
+  BEng in Telecommunications and ICT · MSc Candidate in Teleinformatics
+</p>
+ 
+<p align="center">
+  <a href="mailto:julokozlowskipriv@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-24292F?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+ 
+---
+ 
+## About
+ 
+I am a second-year master's student in Teleinformatics, specialising in **Hardware and Services Security**, and I hold an engineering degree from **Poznan University of Technology**.
+ 
+My work centres on **Artificial Intelligence, Machine Learning and Deep Learning**, complemented by a strong interest in **cybersecurity**. I combine technical skills with organisational ability to deliver projects from concept to completion.
+ 
+## Highlights
+ 
+- **1st place** in an international Huawei AI competition
+- **Master's thesis** (in progress) on Deep Learning and Post-Quantum Cryptography
+- **Engineering thesis** on a model for content-based phishing detection
+- **Professional experience** in IT administration
+ 
+## Research
+ 
+| Thesis | Topic | Areas |
+|---|---|---|
+| Master's (in progress) | Deep Learning and Post-Quantum Cryptography | DL, Cryptography |
+| Engineering | Content-based detection of phishing messages | ML, DL, Cybersecurity |
+ 
+## Experience
+ 
+**Junior IT Administrator**
+- Optimised IT systems
+- Troubleshot warehouse management software
+- Worked with Python, Docker and Linux
+ 
+## Technical Skills
+ 
+| Area | Technologies |
+|---|---|
+| **Machine Learning & Deep Learning** | PyTorch, TensorFlow, Keras, scikit-learn, YOLO, Hugging Face, Ollama |
+| **Data Analysis** | NumPy, pandas, Matplotlib, Jupyter |
+| **Programming Languages** | Python, C++, Go, JavaScript |
+| **Application Development** | React, Android Studio, Postman |
+| **Databases** | PostgreSQL, MySQL |
+| **Infrastructure & Tools** | Linux, Docker, Git |
+ 
+## Current Focus
+ 
+Video processing · Deep learning · YOLO models · Cryptography · PyTorch
+ 
+## Leadership and Activities
+ 
+- **Class Representative:** managing student communication and resolving academic matters
+- **University Choir Member:** developing teamwork, creativity and discipline
+ 
+---
+ 
+<p align="center">
+  Open to discussing opportunities in AI, Machine Learning and cybersecurity.<br>
+  <a href="mailto:julokozlowskipriv@gmail.com">julokozlowskipriv@gmail.com</a>
+</p>
+ 
