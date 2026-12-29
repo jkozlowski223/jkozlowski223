@@ -2,7 +2,7 @@
  
 <p align="center">
   <b>Machine Learning Engineer · Junior IT Administrator</b><br>
-  BEng in Telecommunications and ICT · MSc Candidate in Teleinformatics
+  BEng in ICT · MSc Candidate in ICT
 </p>
  
 <p align="center">
