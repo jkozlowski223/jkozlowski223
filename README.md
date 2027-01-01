@@ -1,8 +1,7 @@
 <h1 align="center">Welcome, my name is Juliusz</h1>
  
 <p align="center">
-  <b>Machine Learning Engineer · Junior IT Administrator</b><br>
-  BEng in ICT · MSc Candidate in ICT
+  <b>Machine Learning · Computer Vision · Cybersecurity</b>
 </p>
  
 <p align="center">
@@ -11,57 +10,35 @@
  
 ---
  
-## About
- 
 I am a second-year master's student in Teleinformatics, specialising in **Hardware and Services Security**, and I hold an engineering degree from **Poznan University of Technology**.
  
-My work centres on **Artificial Intelligence, Machine Learning and Deep Learning**, complemented by a strong interest in **cybersecurity**. I combine technical skills with organisational ability to deliver projects from concept to completion.
+My field of interest is **Machine Learning and Deep Learning**, applied to **Computer Vision** and **cybersecurity**, including **Post-Quantum Cryptography**.
  
-## Highlights
+## Featured Projects
  
-- **1st place** in an international Huawei AI competition
-- **Master's thesis** (in progress) on Deep Learning and Post-Quantum Cryptography
-- **Engineering thesis** on a model for content-based phishing detection
-- **Professional experience** in IT administration
+### [Phishing Detection](https://github.com/jkozlowski223/phishing-detection-ml)
+**My engineering thesis project.** Detects phishing in Polish-language messages with LSTM and CNN models, including text cleaning, training and prediction.
  
-## Research
+`Python` `PyTorch` `spaCy`
  
-| Thesis | Topic | Areas |
-|---|---|---|
-| Master's (in progress) | Deep Learning and Post-Quantum Cryptography | DL, Cryptography |
-| Engineering | Content-based detection of phishing messages | ML, DL, Cybersecurity |
+### [PQC OTT](https://github.com/jkozlowski223/PQC_OTT)
+Video streaming demo secured with post-quantum cryptography (Kyber768, ML-DSA-65) and rotating AES-256 keys.
  
-## Experience
+`Python` `FastAPI` `HLS`
  
-**Junior IT Administrator**
-- Optimised IT systems
-- Troubleshot warehouse management software
-- Worked with Python, Docker and Linux
+### [Random Number Generator](https://github.com/jkozlowski223/trng_generator)
+Multithreaded chaos-based generator with SHA3 post-processing, checked with the NIST statistical test suite.
  
-## Technical Skills
+`Python`
  
-| Area | Technologies |
-|---|---|
-| **Machine Learning & Deep Learning** | PyTorch, TensorFlow, Keras, scikit-learn, YOLO, Hugging Face, Ollama |
-| **Data Analysis** | NumPy, pandas, Matplotlib, Jupyter |
-| **Programming Languages** | Python, C++, Go, JavaScript |
-| **Application Development** | React, Android Studio, Postman |
-| **Databases** | PostgreSQL, MySQL |
-| **Infrastructure & Tools** | Linux, Docker, Git |
+### [RentHome](https://github.com/jkozlowski223/RentHome)
+Full-stack web app for managing rental properties, tenants, contracts and utility usage.
  
-## Current Focus
+`React` `Node.js` `MySQL`
  
-Video processing · Deep learning · YOLO models · Cryptography · PyTorch
+## Tech Stack
  
-## Leadership and Activities
- 
-- **Class Representative:** managing student communication and resolving academic matters
-- **University Choir Member:** developing teamwork, creativity and discipline
- 
----
- 
-<p align="center">
-  Open to discussing opportunities in AI, Machine Learning and cybersecurity.<br>
-  <a href="mailto:julokozlowskipriv@gmail.com">julokozlowskipriv@gmail.com</a>
-</p>
+**ML / DL:** PyTorch, TensorFlow, Keras, scikit-learn, YOLO, Hugging Face, Ollama<br>
+**Languages:** Python, C++, Go, JavaScript<br>
+**Tools:** Linux, Docker, Git, PostgreSQL, MySQL
  
